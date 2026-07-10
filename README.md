@@ -4,7 +4,7 @@ My personal resume as an interactive, trilingual website — built from scratch 
 
 ## 🔗 Live Site
 
-**[virginiaborja.github.io/virginia_borja_resume](https://virginiaborja.github.io/virginia_borja_resume/)**
+**[virginiaborja.github.io/virginiaborja.resume](https://virginiaborja.github.io/virginiaborja.resume/)**
 
 ## ✨ Features
 
@@ -31,8 +31,8 @@ My personal resume as an interactive, trilingual website — built from scratch 
 No installation needed:
 
 ```bash
-git clone https://github.com/virginiaborja/virginia_borja_resume.git
-cd virginia_borja_resume
+git clone https://github.com/virginiaborja/virginiaborja.resume.git
+cd virginiaborja.resume
 ```
 
 Then open `index.html` in your browser — or serve it with any static server (e.g. `python -m http.server`).
@@ -40,7 +40,7 @@ Then open `index.html` in your browser — or serve it with any static server (e
 ## 📁 Project Structure
 
 ```
-virginia_borja_resume/
+virginiaborja.resume/
 ├── index.html          # The whole page, tagged with data-i18n keys
 ├── css/
 │   └── styles.css      # Theming (light/dark), layout, animations
