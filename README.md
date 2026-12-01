@@ -11,7 +11,7 @@ I'm an M.S. Computer Science (AI) student at Palm Beach Atlantic University (B.S
 - **Trilingual:** the whole page switches between English, Portuguese, and Spanish (EN | PT | ES in the navbar), and the choice is remembered
 - **Light & dark mode:** follows the system preference by default, with no flash of the wrong theme on load
 - **Recruiter-first layout:** availability banner, at-a-glance cards (Bachelor's, Master's, GPA, NCAA), and Experience and Projects first
-- **Projects with GitHub links:** SheetSight, Line of Credit Manager, Professional Tennis Analytics Database, Solar System Simulation
+- **Six projects with dates and tech tags:** SheetSight, Professional Tennis Analytics Database, PBA Website Request Assistant, Solar System Simulation, PBA's Code-a-thon, Line of Credit Manager
 - **Accessible:** skip link, visible keyboard focus, ARIA states on toggles and tabs, alt text, `prefers-reduced-motion` support
 - **Fast:** retina-ready WebP photo (~10–17 KB) with JPEG fallback, inline SVG icons, no libraries
 - **Shareable:** Open Graph / Twitter card image for link previews, SVG + PNG favicons

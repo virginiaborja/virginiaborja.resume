@@ -443,7 +443,8 @@ section h2::after {
 
 .xp-company { font-size: 0.93rem; margin-top: 0.15rem; color: var(--text-soft); }
 .xp-company a { font-weight: 600; }
-.xp-loc::before { content: '·'; margin: 0 0.45rem; color: var(--text-soft); }
+.xp-meta { font-size: 0.84rem; color: var(--text-soft); margin-top: 0.2rem; }
+.xp-meta span + span::before { content: '·'; margin: 0 0.45rem; }
 
 .xp-date {
   flex-shrink: 0;
@@ -490,15 +491,28 @@ section h2::after {
 .project-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
 .project-card:hover::before { transform: scaleX(1); }
 
-.project-card h3 { font-size: 1.12rem; font-weight: 600; margin-bottom: 0.45rem; }
-.project-card > p { font-size: 0.93rem; color: var(--text-soft); flex: 1; }
+.project-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.8rem; margin-bottom: 0.5rem; }
+.project-card h3 { font-size: 1.12rem; font-weight: 600; line-height: 1.35; }
+.project-date {
+  flex-shrink: 0;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-soft);
+  background: var(--bg-sunken);
+  border: 1px solid var(--line);
+  padding: 0.16rem 0.6rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.project-card > p { font-size: 0.93rem; color: var(--text-soft); }
 
 .project-foot {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin-top: 1.2rem;
+  margin-top: auto;
+  padding-top: 1.2rem;
 }
 
 .btn-gh {
@@ -553,8 +567,6 @@ section h2::after {
   background: var(--accent-soft);
   color: var(--accent);
 }
-.badge.gold { background: rgba(245, 158, 11, 0.14); color: #a14b06; }
-[data-theme="dark"] .badge.gold { color: #fbbf24; }
 
 .edu-card h3 { font-size: 1.1rem; font-weight: 600; line-height: 1.35; }
 .edu-school { font-size: 0.92rem; font-weight: 600; color: var(--accent); margin: 0.2rem 0 0.6rem; }
@@ -847,8 +859,6 @@ footer {
   .xp-card { padding: 1.15rem 1.15rem; }
   .xp-head { flex-direction: column; gap: 0.5rem; }
   .xp-role-head { flex-direction: column; align-items: flex-start; gap: 0.35rem; }
-  .xp-loc { display: block; }
-  .xp-loc::before { content: none; }
 
   .about-card { padding: 1.3rem; }
   .awards-list li { padding: 0.8rem 1rem; }
