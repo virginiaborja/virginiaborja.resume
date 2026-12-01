@@ -1,61 +1,63 @@
-# Virginia Borja — Interactive Resume 🌐
+# Virginia Borja — Interactive Résumé
 
-My personal resume as an interactive, trilingual website — built from scratch with vanilla HTML, CSS, and JavaScript. No frameworks, no build step: just open it and explore.
+My résumé as a fast, accessible, trilingual website, built from scratch with vanilla HTML, CSS, and JavaScript. No frameworks, no build step.
 
-## 🔗 Live Site
+**Live:** [virginiaborja.github.io/virginiaborja.resume](https://virginiaborja.github.io/virginiaborja.resume/)
 
-**[virginiaborja.github.io/virginiaborja.resume](https://virginiaborja.github.io/virginiaborja.resume/)**
+I'm an M.S. Computer Science (AI) student at Palm Beach Atlantic University (B.S. in Computer Science, Summa Cum Laude, finished in three years) and captain of the NCAA D2 women's tennis team. **I'm looking for full-time Software Engineering, AI/ML, and Data roles starting July 2027.**
 
-## ✨ Features
+## Features
 
-- **🌍 Trilingual** — switch the entire page between English, Portuguese, and Spanish with the EN | PT | ES control in the navbar; the choice is remembered between visits
-- **🌗 Light & dark mode** — a professional sun/moon toggle that follows your system preference by default and remembers your choice
-- **⌨️ Typewriter hero** — an animated tagline that cycles through my current roles (translated per language), over a gradient hero with floating color blobs and an animated photo ring
-- **📊 At-a-glance cards** — Bachelor's, Master's, GPA (3.98 · Summa Cum Laude), and NCAA D2 tennis, always on one line in any language
-- **🧭 Smart navigation** — sticky glass navbar with scroll-spy highlighting, smooth scrolling, and a mobile hamburger menu
-- **🎞️ Scroll-reveal animations** — sections and cards fade in with a stagger (and respect `prefers-reduced-motion`)
-- **📚 Interactive courses** — Undergraduate/Graduate tabs with expandable semester accordions
-- **🏆 Numbered awards** — two side-by-side boxes listing 12 honors, each linking to the announcement article
-- **📈 Language bars** — animated proficiency bars for Portuguese, English, and Spanish
-- **📱 Fully responsive** — from wide desktop down to phones, plus print-friendly styles
+- **Trilingual:** the whole page switches between English, Portuguese, and Spanish (EN | PT | ES in the navbar), and the choice is remembered
+- **Light & dark mode:** follows the system preference by default, with no flash of the wrong theme on load
+- **Recruiter-first layout:** availability banner, at-a-glance cards (Bachelor's, Master's, GPA, NCAA), and Experience and Projects first
+- **Projects with GitHub links:** SheetSight, Line of Credit Manager, Professional Tennis Analytics Database, Solar System Simulation
+- **Accessible:** skip link, visible keyboard focus, ARIA states on toggles and tabs, alt text, `prefers-reduced-motion` support
+- **Fast:** retina-ready WebP photo (~10–17 KB) with JPEG fallback, inline SVG icons, no libraries
+- **Shareable:** Open Graph / Twitter card image for link previews, SVG + PNG favicons
+- **Responsive and printable:** from wide desktop to small phones, plus print styles
 
-## 🛠️ Built With
+## Built With
 
-- **HTML5** — semantic, accessible markup with `data-i18n` translation keys
-- **CSS3** — custom properties for theming, grid/flexbox layouts, keyframe animations, CSS counters for the awards numbering
-- **Vanilla JavaScript** — theme + language switching (localStorage), an i18n dictionary for all three languages, IntersectionObserver reveals and scroll-spy, typewriter effect
-- **Google Fonts** — Poppins & Inter
+- **HTML5:** semantic markup with `data-i18n` translation keys and an inline SVG icon sprite
+- **CSS3:** custom-property theming, grid/flexbox, CSS counters for the awards numbering
+- **Vanilla JavaScript:** i18n dictionaries, theme/language persistence, IntersectionObserver reveals and scroll-spy
+- **Python + Pillow** (`tools/build_images.py`): generates the optimized photos, the link-preview image, and favicons
 
-## 🚀 Running Locally
-
-No installation needed:
+## Running Locally
 
 ```bash
 git clone https://github.com/virginiaborja/virginiaborja.resume.git
 cd virginiaborja.resume
+python -m http.server
 ```
 
-Then open `index.html` in your browser — or serve it with any static server (e.g. `python -m http.server`).
+Then open <http://localhost:8000>.
 
-## 📁 Project Structure
+## Updating Images
+
+To replace the profile photo and regenerate every derived image (hero sizes, link preview, favicons):
+
+```bash
+py tools/build_images.py path/to/new-photo.jpg
+```
+
+## Project Structure
 
 ```
 virginiaborja.resume/
-├── index.html          # The whole page, tagged with data-i18n keys
-├── css/
-│   └── styles.css      # Theming (light/dark), layout, animations
-├── js/
-│   └── script.js       # i18n dictionaries (EN/PT/ES), theme, typewriter, interactions
-└── images/
-    └── myphoto.jpg     # Profile photo
+├── index.html            # Page markup, tagged with data-i18n keys
+├── css/styles.css        # Theming (light/dark), layout, responsive + print styles
+├── js/script.js          # EN/PT/ES dictionaries, theme, typewriter, interactions
+├── images/               # Photo (master + optimized sizes), og-image, favicons
+├── files/                # Résumé PDF goes here (see files/README.md)
+└── tools/build_images.py # Image pipeline
 ```
 
-## 👋 About Me
+## More of My Work
 
-I'm Virginia Borja — Computer Science graduate (Summa Cum Laude) and M.S. student in Computer Science & AI at Palm Beach Atlantic University, AI & software developer, and NCAA D2 student-athlete. More of my work:
-
-- [My web-developer page](https://virginiaborja.github.io/webdeveloper/)
-- [My main site](https://virginiaborja.github.io/)
+- [GitHub](https://github.com/virginiaborja)
+- [Web developer page](https://virginiaborja.github.io/webdeveloper/)
 
 ---
 

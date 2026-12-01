@@ -3,27 +3,70 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Virginia Borja — Resume</title>
-  <meta name="description" content="Resume of Virginia Borja — Computer Science graduate, AI developer, and NCAA student-athlete."/>
+  <title>Virginia Borja — Résumé</title>
+  <meta name="description" content="Virginia Borja — M.S. Computer Science (AI) student and Summa Cum Laude CS graduate. Open to full-time Software Engineering, AI/ML and Data roles from July 2027."/>
+  <meta name="author" content="Virginia Borja"/>
+  <link rel="canonical" href="https://virginiaborja.github.io/virginiaborja.resume/"/>
+  <meta name="theme-color" content="#1e3a8a"/>
+
+  <meta property="og:type" content="profile"/>
+  <meta property="og:title" content="Virginia Borja — Résumé"/>
+  <meta property="og:description" content="M.S. Computer Science (AI) student · Summa Cum Laude CS graduate · NCAA D2 tennis captain. Open to full-time Software Engineering, AI/ML and Data roles from July 2027."/>
+  <meta property="og:url" content="https://virginiaborja.github.io/virginiaborja.resume/"/>
+  <meta property="og:image" content="https://virginiaborja.github.io/virginiaborja.resume/images/og-image.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="Virginia Borja — Software Engineering, AI/ML and Data"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Virginia Borja — Résumé"/>
+  <meta name="twitter:description" content="Open to full-time Software Engineering, AI/ML and Data roles from July 2027."/>
+  <meta name="twitter:image" content="https://virginiaborja.github.io/virginiaborja.resume/images/og-image.png"/>
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml"/>
+  <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png"/>
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png"/>
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = 'light';
+      d.classList.add('js');
+      try { t = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (e) {}
+      d.setAttribute('data-theme', t);
+    })();
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="images/profile-336.webp 336w, images/profile-504.webp 504w" imagesizes="168px">
 
   <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm17 2-9 6-9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57l-.02-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22l-.01 3.29c0 .32.21.69.82.57A12 12 0 0 0 12 .3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-5-5m5 5 5-5M4 17v3h16v-3"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m0 0-6 6m6-6 6 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  </svg>
+
+  <a href="#main" class="skip-link" data-i18n="skip">Skip to content</a>
 
   <!-- ======= NAV ======= -->
-  <nav id="navbar">
+  <nav id="navbar" aria-label="Main">
     <div class="nav-inner">
-      <a href="#top" class="brand">V<span>B</span></a>
+      <a href="#top" class="brand" aria-label="Virginia Borja — top of page">V<span>B</span></a>
 
       <div class="nav-links" id="navLinks">
-        <a href="#skills" data-i18n="nav-skills">Skills</a>
         <a href="#experience" data-i18n="nav-xp">Experience</a>
         <a href="#projects" data-i18n="nav-projects">Projects</a>
+        <a href="#skills" data-i18n="nav-skills">Skills</a>
         <a href="#education" data-i18n="nav-edu">Education</a>
         <a href="#courses" data-i18n="nav-courses">Courses</a>
         <a href="#languages" data-i18n="nav-lang">Languages</a>
@@ -34,15 +77,15 @@
 
       <div class="nav-actions">
         <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
-          <button data-lang="en" class="active">EN</button>
-          <button data-lang="pt">PT</button>
-          <button data-lang="es">ES</button>
+          <button type="button" data-lang="en" aria-pressed="true" lang="en" title="English">EN</button>
+          <button type="button" data-lang="pt" aria-pressed="false" lang="pt-BR" title="Português">PT</button>
+          <button type="button" data-lang="es" aria-pressed="false" lang="es" title="Español">ES</button>
         </div>
-        <button id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <button type="button" id="themeToggle" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle dark mode">
           <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="7.05" y2="7.05"/><line x1="16.95" y1="16.95" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="7.05" y2="16.95"/><line x1="16.95" y1="7.05" x2="19.07" y2="4.93"/></svg>
         </button>
-        <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <button type="button" class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -51,50 +94,47 @@
 
   <!-- ======= HERO ======= -->
   <header class="hero" id="top">
-    <div class="hero-blob blob-1"></div>
-    <div class="hero-blob blob-2"></div>
+    <div class="hero-blob blob-1" aria-hidden="true"></div>
+    <div class="hero-blob blob-2" aria-hidden="true"></div>
 
-    <div class="hero-content reveal">
+    <div class="hero-content">
+      <p class="availability"><span class="pulse" aria-hidden="true"></span><span data-i18n="avail">Open to full-time Software Engineering, AI/ML &amp; Data roles from July 2027</span></p>
+
       <div class="photo-ring">
-        <img src="images/myphoto.jpg" alt="Virginia Borja"/>
+        <picture>
+          <source type="image/webp" srcset="images/profile-336.webp 336w, images/profile-504.webp 504w" sizes="168px">
+          <img src="images/profile-336.jpg" srcset="images/profile-336.jpg 336w, images/profile-504.jpg 504w" sizes="168px"
+               width="168" height="168" alt="Portrait of Virginia Borja" fetchpriority="high" decoding="async">
+        </picture>
       </div>
 
       <h1>Virginia&nbsp;Borja</h1>
-      <p class="tagline"><span id="typewriter"></span><span class="caret">|</span></p>
+      <p class="tagline">
+        <span class="sr-only" data-i18n="roles-sr">AI &amp; Software Engineering, M.S. Computer Science (AI) student, Web Designer &amp; Developer, NCAA D2 Tennis Captain</span>
+        <span id="typewriter" aria-hidden="true"></span><span class="caret" aria-hidden="true">|</span>
+      </p>
 
       <div class="hero-stats">
         <div class="stat"><strong data-i18n="stat1-t">Bachelor's</strong><span data-i18n="stat1-s">Computer Science &amp; Business</span></div>
         <div class="stat"><strong data-i18n="stat2-t">Master's</strong><span data-i18n="stat2-s">Computer Science &amp; AI</span></div>
         <div class="stat"><strong>GPA</strong><span>3.98 · Summa Cum Laude</span></div>
-        <div class="stat"><strong>NCAA</strong><span data-i18n="stat4-s">D2 Women's Tennis</span></div>
+        <div class="stat"><strong>NCAA</strong><span data-i18n="stat4-s">D2 Women's Tennis Captain</span></div>
       </div>
 
       <div class="hero-cta">
-        <a class="btn btn-primary" href="mailto:viihborja@hotmail.com" data-i18n="cta-email">✉️ Email Me</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/virginia-borja-6930982a6">in&nbsp; LinkedIn</a>
+        <a class="btn btn-primary" href="mailto:viihborja@hotmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="cta-email">Email me</span></a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/virginia-borja-6930982a6/"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/virginiaborja"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+        <!-- PLACEHOLDER — résumé PDF. No PDF is in the repo yet. Add files/Virginia-Borja-Resume.pdf,
+             then delete the word "hidden" below to show the button. See files/README.md. -->
+        <a class="btn btn-ghost" id="pdfBtn" href="files/Virginia-Borja-Resume.pdf" download hidden><svg aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="cta-pdf">Download résumé (PDF)</span></a>
       </div>
     </div>
 
-    <a href="#skills" class="scroll-hint" aria-label="Scroll to content">▾</a>
+    <a href="#experience" class="scroll-hint" aria-label="Scroll to content"><svg aria-hidden="true"><use href="#i-chevron"/></svg></a>
   </header>
 
-  <main>
-
-    <!-- ======= SKILLS ======= -->
-    <section id="skills">
-      <h2 class="reveal"><span class="kicker" data-i18n="k-skills">What I do</span><span data-i18n="t-skills">Skills</span></h2>
-      <div class="skills-grid">
-        <div class="skill-card reveal"><div class="skill-icon">💻</div><h3 data-i18n="skill1-h">Programming</h3><p>Python, C, C++, Java, JavaScript, SQL...</p></div>
-        <div class="skill-card reveal"><div class="skill-icon">🌐</div><h3 data-i18n="skill2-h">Website Development</h3><p>HTML, CSS, WordPress...</p></div>
-        <div class="skill-card reveal"><div class="skill-icon">📊</div><h3>Microsoft 365</h3><p>Word, Excel, PowerPoint, Access...</p></div>
-        <div class="skill-card reveal"><div class="skill-icon">🏢</div><h3 data-i18n="skill4-h">Business Administration</h3><p data-i18n="skill4-p">Experienced with marketing, management, property rentals, banking operations, and drafting contracts.</p></div>
-        <div class="skill-card reveal"><div class="skill-icon">📈</div><h3 data-i18n="skill5-h">Data Analysis &amp; Statistics</h3><p data-i18n="skill5-p">Skilled in analyzing data sets, interpreting statistical results, and generating insights.</p></div>
-        <div class="skill-card reveal"><div class="skill-icon">🎨</div><h3 data-i18n="skill6-h">Design &amp; Media Creation</h3><p data-i18n="skill6-p">Proficient with Canva for graphic and logo design, as well as video editing for digital content creation.</p></div>
-        <div class="skill-card reveal"><div class="skill-icon">⏳</div><h3 data-i18n="skill7-h">Time Management</h3><p data-i18n="skill7-p">Efficient in balancing priorities and maintaining a structured schedule as an NCAA student-athlete.</p></div>
-        <div class="skill-card reveal"><div class="skill-icon">🤝</div><h3 data-i18n="skill8-h">Teamwork &amp; Leadership</h3><p data-i18n="skill8-p">Experienced in team collaboration and leading initiatives in athletic, academic, and professional environments.</p></div>
-        <div class="skill-card reveal"><div class="skill-icon">🧠</div><h3 data-i18n="skill9-h">Problem-solving</h3><p data-i18n="skill9-p">Strong ability to resolve complex issues, optimize processes, and find efficient solutions.</p></div>
-      </div>
-    </section>
+  <main id="main" tabindex="-1">
 
     <!-- ======= EXPERIENCE ======= -->
     <section id="experience">
@@ -102,74 +142,139 @@
       <div class="xp-timeline">
 
         <article class="xp-item reveal">
-          <div class="xp-dot"></div>
-          <div class="xp-card">
-            <h3><span data-i18n="xp1-t">Summer Intern</span> <span class="at">|</span> <a href="https://inter.co/">Inter</a></h3>
-            <p data-i18n="xp1-p">Intern in the Summer Experience Program with the Product Engineering International team at Inter's Miami office, supporting software development and AI-driven initiatives in fintech, including LLM-based applications and digital product solutions.</p>
+          <div class="xp-dot" aria-hidden="true"></div>
+          <div class="card xp-card">
+            <header class="xp-head">
+              <div>
+                <h3><a href="https://www.pba.edu/">Palm Beach Atlantic University</a></h3>
+              </div>
+            </header>
+            <div class="xp-role">
+              <div class="xp-role-head">
+                <h4 data-i18n="xp-sm-t">Social Media Student Worker</h4>
+                <span class="xp-date" data-i18n="xp-sm-d">Nov 2026 – Present</span>
+              </div>
+            </div>
+            <div class="xp-role">
+              <div class="xp-role-head">
+                <h4 data-i18n="xp-web-t">Web Designer &amp; Developer</h4>
+                <span class="xp-date" data-i18n="xp-web-d">Aug 2025 – Present</span>
+              </div>
+              <p data-i18n="xp-web-p">Build and maintain university websites in WordPress, HTML and CSS, partnering with departments across campus. Built a Python/Flask tool that streamlines web change requests: it checks each requested edit against the live page, validates deadlines, and routes requests to the web team. I also write articles for PBA News.</p>
+              <ul class="tags" aria-label="Technologies"><li>WordPress</li><li>HTML</li><li>CSS</li><li>Python</li><li>Flask</li></ul>
+            </div>
           </div>
         </article>
 
         <article class="xp-item reveal">
-          <div class="xp-dot"></div>
-          <div class="xp-card">
-            <h3><span data-i18n="xp2-t">Web Designer &amp; AI Developer</span> <span class="at">|</span> <a href="https://www.pba.edu/">Palm Beach Atlantic University</a></h3>
-            <p data-i18n="xp2-p">Developed, edited, and maintained university websites using WordPress as part of the Web Design team. Designed and implemented a Python-based AI solution to automate workflows and improve operational efficiency across university departments.</p>
+          <div class="xp-dot" aria-hidden="true"></div>
+          <div class="card xp-card">
+            <header class="xp-head">
+              <div>
+                <h3 data-i18n="xp-inter-t">AI &amp; Software Engineering Intern</h3>
+                <p class="xp-company"><a href="https://inter.co/">Inter</a><span class="xp-loc">Miami, FL · Brickell Key</span></p>
+              </div>
+              <span class="xp-date" data-i18n="xp-inter-d">May – Aug 2026</span>
+            </header>
+            <p data-i18n="xp-inter-p">Developed an internal AI agent that lets teams query operational and product metrics in natural language, and worked on LLM-based applications.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>Trino</li><li>Data Lake</li><li>New Relic</li><li>React</li><li>Streamlit</li><li>AWS</li><li>GitLab CI/CD</li></ul>
           </div>
         </article>
 
         <article class="xp-item reveal">
-          <div class="xp-dot"></div>
-          <div class="xp-card">
-            <h3><span data-i18n="xp3-t">Web Developer &amp; Event Manager</span> <span class="at">|</span> <a href="https://wcoc.charity/">WCOC Charity Beautyman Cup</a></h3>
-            <p data-i18n="xp3-p">Designed and maintained the official Beautyman Cup website. Managed event logistics, registrations, and coordination to support a successful charity tennis tournament that promotes health and longevity.</p>
+          <div class="xp-dot" aria-hidden="true"></div>
+          <div class="card xp-card">
+            <header class="xp-head">
+              <div>
+                <h3 data-i18n="xp-wcoc-t">Web Developer &amp; Event Manager</h3>
+                <p class="xp-company"><a href="https://wcoc.charity/">WCOC Charity</a><span class="xp-loc">World Championships Organizing Committee</span></p>
+              </div>
+              <span class="xp-date" data-i18n="xp-wcoc-d">Aug – Dec 2025</span>
+            </header>
+            <p data-i18n="xp-wcoc-p">Designed and maintained the official Beautyman Cup website. Managed event logistics, registrations, and coordination to support a successful charity tennis tournament that promotes health and longevity.</p>
           </div>
         </article>
 
         <article class="xp-item reveal">
-          <div class="xp-dot"></div>
-          <div class="xp-card">
-            <h3><span data-i18n="xp4-t">Computer Science Intern</span> <span class="at">|</span> <a href="https://engajer.com/">Engajer AI</a></h3>
-            <p data-i18n="xp4-p">Supported AI-driven web and application features by developing, debugging, and deploying code. Managed cloud infrastructure using AWS, GitHub, and Render, and integrated backend logic with front-end components to improve application reliability and performance.</p>
+          <div class="xp-dot" aria-hidden="true"></div>
+          <div class="card xp-card">
+            <header class="xp-head">
+              <div>
+                <h3 data-i18n="xp-eng-t">Computer Science Intern</h3>
+                <p class="xp-company"><a href="https://engajer.com/">Engajer AI</a></p>
+              </div>
+              <span class="xp-date" data-i18n="xp-eng-d">Jul – Sep 2025</span>
+            </header>
+            <p data-i18n="xp-eng-p">Developed AI-powered features for the company's website and app, and debugged and deployed Python code.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>AWS</li><li>GitHub</li><li>Render</li></ul>
           </div>
         </article>
 
         <article class="xp-item reveal">
-          <div class="xp-dot"></div>
-          <div class="xp-card">
-            <h3><span data-i18n="xp5-t">Business Intern</span> <span class="at">|</span> <a href="https://www.ritzcarlton.com/">The Ritz-Carlton Dallas, Las Colinas</a></h3>
-            <p data-i18n="xp5-p">Supported business administration and digital initiatives by contributing to brand design, improving the website, managing social media accounts, and editing multilingual video content to increase audience reach and engagement.</p>
+          <div class="xp-dot" aria-hidden="true"></div>
+          <div class="card xp-card">
+            <header class="xp-head">
+              <div>
+                <h3 data-i18n="xp-ritz-t">Business Intern</h3>
+                <p class="xp-company"><a href="https://www.ritzcarlton.com/">The Ritz-Carlton Dallas, Las Colinas</a><span class="xp-loc" data-i18n="xp-ritz-loc">Remote</span></p>
+              </div>
+              <span class="xp-date" data-i18n="xp-ritz-d">Jun – Aug 2025</span>
+            </header>
+            <p data-i18n="xp-ritz-p">Supported business administration and digital initiatives by contributing to brand design, improving the website, managing social media accounts, and editing multilingual video content to increase audience reach and engagement.</p>
           </div>
         </article>
 
         <article class="xp-item reveal">
-          <div class="xp-dot"></div>
-          <div class="xp-card">
-            <h3><span data-i18n="xp6-t">Business Administrator</span> <span class="at">|</span> <a href="https://patiovirginia.com.br/">Faraó Empreendimentos LTDA</a></h3>
-            <p data-i18n="xp6-p">Managed operations for 40+ properties, increasing rentals by 19.5% through financial analysis, marketing improvements, contract management, and customer communication while resolving banking and operational matters.</p>
+          <div class="xp-dot" aria-hidden="true"></div>
+          <div class="card xp-card">
+            <header class="xp-head">
+              <div>
+                <h3 data-i18n="xp-cga-t">Pickleball Instructor</h3>
+                <p class="xp-company"><a href="https://virginiaborja.github.io/crazzygoatarena/">Cräzzy Goat Arena</a></p>
+              </div>
+              <span class="xp-date" data-i18n="xp-cga-d">Apr – Jul 2023</span>
+            </header>
+            <p data-i18n="xp-cga-p">Provided high-quality lessons to players of all skill levels, organized tournaments for adults and children, and maintained a positive and engaging learning environment. Also designed and built the arena's website.</p>
           </div>
         </article>
 
         <article class="xp-item reveal">
-          <div class="xp-dot"></div>
-          <div class="xp-card">
-            <h3><span data-i18n="xp7-t">Tennis Coach</span> <span class="at">|</span> <a href="https://ccbh.com.br/">Clube Campestre</a></h3>
-            <p data-i18n="xp7-p">Trained players of various ages and skill levels, focusing on technical development, physical conditioning, and match strategy.</p>
+          <div class="xp-dot" aria-hidden="true"></div>
+          <div class="card xp-card">
+            <header class="xp-head">
+              <div>
+                <h3 data-i18n="xp-pv-t">Business Administrator</h3>
+                <p class="xp-company"><a href="https://patiovirginia.com.br/">Pátio Virginia</a></p>
+              </div>
+              <span class="xp-date" data-i18n="xp-pv-d">Jan 2020 – Present</span>
+            </header>
+            <p data-i18n="xp-pv-p">Manage operations for 40+ rental properties, increasing occupancy by 19.5% through financial analysis, marketing, contract management, and customer communication.</p>
           </div>
         </article>
 
         <article class="xp-item reveal">
-          <div class="xp-dot"></div>
-          <div class="xp-card">
-            <h3><span data-i18n="xp8-t">Pickleball Instructor</span> <span class="at">|</span> <a href="https://virginiaborja.github.io/crazzygoatarena/">Cräzzy Goat Arena</a></h3>
-            <p data-i18n="xp8-p">Provided high-quality lessons to players of all skill levels, organized tournaments for adults and children, and maintained a positive and engaging learning environment.</p>
+          <div class="xp-dot" aria-hidden="true"></div>
+          <div class="card xp-card">
+            <header class="xp-head">
+              <div>
+                <h3 data-i18n="xp-cc-t">Tennis Coach</h3>
+                <p class="xp-company"><a href="https://ccbh.com.br/">Clube Campestre</a></p>
+              </div>
+            </header>
+            <p data-i18n="xp-cc-p">Trained players of various ages and skill levels, focusing on technical development, physical conditioning, and match strategy.</p>
           </div>
         </article>
 
         <article class="xp-item reveal">
-          <div class="xp-dot"></div>
-          <div class="xp-card">
-            <h3><span data-i18n="xp9-t">Dog Sitter</span> <span class="at">|</span> <a href="https://www.instagram.com/amendoeirasoficial/">Condomínio Amendoeiras</a></h3>
-            <p data-i18n="xp9-p">Provided reliable pet care services, including feeding, playing, and walking, while ensuring animal safety and building trust with pet owners through clear communication and responsibility.</p>
+          <div class="xp-dot" aria-hidden="true"></div>
+          <div class="card xp-card">
+            <header class="xp-head">
+              <div>
+                <h3 data-i18n="xp-ds-t">Dog Sitter</h3>
+                <p class="xp-company"><a href="https://www.instagram.com/amendoeirasoficial/">Condomínio Amendoeiras</a></p>
+              </div>
+            </header>
+            <p data-i18n="xp-ds-p">Provided reliable pet care services, including feeding, playing, and walking, while ensuring animal safety and building trust with pet owners through clear communication and responsibility.</p>
           </div>
         </article>
 
@@ -181,27 +286,74 @@
       <h2 class="reveal"><span class="kicker" data-i18n="k-projects">Things I've built</span><span data-i18n="t-projects">Projects</span></h2>
       <div class="projects-grid">
 
-        <div class="project-card reveal">
-          <div class="project-icon">🤖</div>
-          <h3 data-i18n="proj1-h">My Artificial Intelligence</h3>
-          <p data-i18n="proj1-p">Created and implemented a Python-based AI solution leveraging ChatGPT to analyze and approve web requests using university data, automate decision support, and improve workflow efficiency across university departments.</p>
-          <a class="project-link" href="https://web-request-chat-bot-0597109ebf8a.herokuapp.com/">PBA Web Request Assistant →</a>
-        </div>
+        <article class="card project-card reveal">
+          <h3>SheetSight</h3>
+          <p data-i18n="proj-ss-p">Turns spreadsheets and bank statements into interactive financial dashboards. The AI never calculates numbers: all math runs in pandas.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>pandas</li><li>React</li><li>Vite</li></ul>
+          <div class="project-foot">
+            <a class="btn-gh" href="https://github.com/virginiaborja/sheetsight-showcase"><svg aria-hidden="true"><use href="#i-github"/></svg><span data-i18n="proj-btn">View on GitHub</span></a>
+            <span class="project-note"><svg aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="proj-ss-note">Source private · showcase repo</span></span>
+          </div>
+        </article>
 
-        <div class="project-card reveal">
-          <div class="project-icon">🖥️</div>
-          <h3 data-i18n="proj2-h">My Website</h3>
-          <p data-i18n="proj2-p">Designed and developed responsive, user-focused websites for personal portfolios, professional resumes, brands, and businesses using HTML, CSS, and WordPress.</p>
-          <a class="project-link" href="https://virginiaborja.github.io/webdeveloper/">Web Developer Virginia Borja →</a>
-        </div>
+        <article class="card project-card reveal">
+          <h3>Line of Credit Manager</h3>
+          <p data-i18n="proj-loc-p">Full-stack line-of-credit tracker with daily interest accrual, a balance chart and a branch map, on a Node/Express + MySQL REST API with bcrypt auth.</p>
+          <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>Leaflet</li><li>Cordova</li></ul>
+          <div class="project-foot">
+            <a class="btn-gh" href="https://github.com/virginiaborja/line-of-credit-manager"><svg aria-hidden="true"><use href="#i-github"/></svg><span data-i18n="proj-btn">View on GitHub</span></a>
+          </div>
+        </article>
 
-        <div class="project-card reveal">
-          <div class="project-icon">⛪</div>
-          <h3>Code-a-thon</h3>
-          <p data-i18n="proj3-p">Collaborated with a team of 13 students to redesign a live website used by 600+ users for a local outreach event, focusing on UI/UX, mobile responsiveness, and user experience.</p>
-          <a class="project-link" href="https://www.pba.edu/news/pba-students-harness-the-power-of-technology-to-help-local-church/" data-i18n="proj3-link">PBA's Code-a-thon Article →</a>
-        </div>
+        <article class="card project-card reveal">
+          <h3>Professional Tennis Analytics Database</h3>
+          <p data-i18n="proj-ten-p">Relational database for ATP tennis analytics (2015–2024): one schema in MySQL 8.0 and Microsoft Access, a Python ETL and 16 analytical SQL views.</p>
+          <ul class="tags" aria-label="Technologies"><li>SQL</li><li>MySQL</li><li>Microsoft Access</li><li>Python</li></ul>
+          <div class="project-foot">
+            <a class="btn-gh" href="https://github.com/virginiaborja/tennis-analytics-database"><svg aria-hidden="true"><use href="#i-github"/></svg><span data-i18n="proj-btn">View on GitHub</span></a>
+          </div>
+        </article>
 
+        <article class="card project-card reveal">
+          <h3>Solar System Simulation</h3>
+          <p data-i18n="proj-sol-p">Real-time 3D solar system with GLSL shaders, Phong lighting, textured planets, a procedural starfield and elliptical orbits.</p>
+          <ul class="tags" aria-label="Technologies"><li>C++</li><li>OpenGL</li><li>GLSL</li></ul>
+          <div class="project-foot">
+            <a class="btn-gh" href="https://github.com/virginiaborja/solar-system-opengl"><svg aria-hidden="true"><use href="#i-github"/></svg><span data-i18n="proj-btn">View on GitHub</span></a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ======= SKILLS ======= -->
+    <section id="skills">
+      <h2 class="reveal"><span class="kicker" data-i18n="k-skills">What I work with</span><span data-i18n="t-skills">Skills</span></h2>
+      <div class="skills-grid">
+        <div class="card skill-group reveal">
+          <h3 data-i18n="sk-lang">Languages</h3>
+          <ul class="chips"><li>Python</li><li>C++</li><li>C</li><li>Java</li><li>JavaScript</li><li>SQL</li><li>HTML/CSS</li></ul>
+        </div>
+        <div class="card skill-group reveal">
+          <h3 data-i18n="sk-fw">Frameworks &amp; Libraries</h3>
+          <ul class="chips"><li>FastAPI</li><li>React</li><li>Vite</li><li>pandas</li><li>PyTorch</li></ul>
+        </div>
+        <div class="card skill-group reveal">
+          <h3 data-i18n="sk-ai">AI &amp; Data</h3>
+          <ul class="chips"><li data-i18n="sk-genai">Generative AI / LLMs</li><li>OpenAI API</li><li>Tableau</li></ul>
+        </div>
+        <div class="card skill-group reveal">
+          <h3 data-i18n="sk-cloud">Cloud &amp; DevOps</h3>
+          <ul class="chips"><li>AWS</li><li>GitLab CI/CD</li><li>Git/GitHub</li></ul>
+        </div>
+        <div class="card skill-group reveal">
+          <h3 data-i18n="sk-db">Databases</h3>
+          <ul class="chips"><li>MySQL</li><li>Microsoft Access</li></ul>
+        </div>
+        <div class="card skill-group reveal">
+          <h3 data-i18n="sk-web">Web &amp; Graphics</h3>
+          <ul class="chips"><li>WordPress</li><li>OpenGL/GLSL</li></ul>
+        </div>
       </div>
     </section>
 
@@ -210,27 +362,29 @@
       <h2 class="reveal"><span class="kicker" data-i18n="k-edu">Where I've studied</span><span data-i18n="t-edu">Education</span></h2>
       <div class="edu-grid">
 
-        <div class="edu-card reveal">
-          <div class="edu-badges"><span class="badge gold">🏅 Summa Cum Laude</span><span class="badge">GPA 3.98</span></div>
-          <h3 data-i18n="edu1-h">B.S. in Computer Science, Minor in Business Administration — PBA</h3>
-          <p data-i18n="edu1-p">Bachelor of Science in Computer Science with a Minor in Business Administration at Palm Beach Atlantic University. Completed the degree in three years with highest honors (Summa Cum Laude, gold) while competing as an NCAA Division II student-athlete on the women's tennis team.</p>
+        <article class="card edu-card reveal">
+          <div class="edu-badges"><span class="badge" data-i18n="edu-ms-b1">Expected May 2027</span><span class="badge">GPA 4.0</span></div>
+          <h3 data-i18n="edu-ms-h">M.S. in Computer Science (Artificial Intelligence)</h3>
+          <p class="edu-school">Palm Beach Atlantic University</p>
+          <p data-i18n="edu-ms-p">Master of Science in Computer Science with a focus on Artificial Intelligence, pursued while competing in NCAA Division II women's tennis.</p>
           <ul class="edu-facts">
-            <li data-i18n="edu1-f1"><strong>Major:</strong> Computer Science</li>
-            <li data-i18n="edu1-f2"><strong>Minor:</strong> Business Administration</li>
-            <li data-i18n="edu1-f3"><strong>Dates:</strong> August 2023 – May 2026</li>
+            <li data-i18n="edu-ms-f1"><strong>Dates:</strong> May 2026 – May 2027 (expected)</li>
+            <li><strong>GPA:</strong> 4.0</li>
+          </ul>
+        </article>
+
+        <article class="card edu-card reveal">
+          <div class="edu-badges"><span class="badge gold">Summa Cum Laude</span><span class="badge">GPA 3.98</span><span class="badge" data-i18n="edu-bs-b3">Completed in 3 years</span></div>
+          <h3 data-i18n="edu-bs-h">B.S. in Computer Science, Minor in Business Administration</h3>
+          <p class="edu-school">Palm Beach Atlantic University</p>
+          <p data-i18n="edu-bs-p">Completed the degree in three years with highest honors (Summa Cum Laude, gold) while competing as an NCAA Division II student-athlete on the women's tennis team.</p>
+          <ul class="edu-facts">
+            <li data-i18n="edu-bs-f1"><strong>Major:</strong> Computer Science</li>
+            <li data-i18n="edu-bs-f2"><strong>Minor:</strong> Business Administration</li>
+            <li data-i18n="edu-bs-f3"><strong>Dates:</strong> August 2023 – May 2026</li>
             <li><strong>GPA:</strong> 3.98</li>
           </ul>
-        </div>
-
-        <div class="edu-card reveal">
-          <div class="edu-badges"><span class="badge" data-i18n="edu2-badge">🎓 In Progress</span></div>
-          <h3 data-i18n="edu2-h">M.S. in Computer Science &amp; Artificial Intelligence — PBA</h3>
-          <p data-i18n="edu2-p">Masters of Science in Computer Science and Artificial Intelligence at Palm Beach Atlantic University. Accelerated program designed to be completed in 1.5 years while competing as an NCAA athlete on the women's tennis team.</p>
-          <ul class="edu-facts">
-            <li data-i18n="edu2-f1"><strong>Masters:</strong> Computer Science</li>
-            <li data-i18n="edu2-f2"><strong>Dates:</strong> May 2026 – May 2027</li>
-          </ul>
-        </div>
+        </article>
 
       </div>
     </section>
@@ -239,13 +393,13 @@
     <section id="courses">
       <h2 class="reveal"><span class="kicker" data-i18n="k-courses">What I've taken</span><span data-i18n="t-courses">Courses</span></h2>
 
-      <div class="course-tabs reveal">
-        <button class="tab-btn active" data-tab="undergrad" data-i18n="tab-ug">Undergraduate</button>
-        <button class="tab-btn" data-tab="grad" data-i18n="tab-g">Graduate</button>
+      <div class="course-tabs reveal" role="tablist">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" aria-controls="undergrad" data-tab="undergrad" data-i18n="tab-ug">Undergraduate</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="grad" data-tab="grad" data-i18n="tab-g">Graduate</button>
       </div>
 
-      <div class="tab-panel active" id="undergrad">
-        <details class="semester reveal">
+      <div class="tab-panel active" id="undergrad" role="tabpanel">
+        <details class="semester">
           <summary><span class="sem-name" data-i18n="sem1-n">Fall 2023</span><span class="sem-count" data-i18n="sem1-c">8 courses</span></summary>
           <div class="sem-body">
             <p>CSC 1003 - Introduction to Computer Science</p>
@@ -259,7 +413,7 @@
           </div>
         </details>
 
-        <details class="semester reveal">
+        <details class="semester">
           <summary><span class="sem-name" data-i18n="sem2-n">Spring 2024</span><span class="sem-count" data-i18n="sem2-c">8 courses</span></summary>
           <div class="sem-body">
             <p>CSC 2133 - Introduction to Information Systems</p>
@@ -273,7 +427,7 @@
           </div>
         </details>
 
-        <details class="semester reveal">
+        <details class="semester">
           <summary><span class="sem-name" data-i18n="sem3-n">Fall 2024</span><span class="sem-count" data-i18n="sem3-c">8 courses</span></summary>
           <div class="sem-body">
             <p>CSC 2253 - Discrete Structures</p>
@@ -287,7 +441,7 @@
           </div>
         </details>
 
-        <details class="semester reveal">
+        <details class="semester">
           <summary><span class="sem-name" data-i18n="sem4-n">Spring 2025</span><span class="sem-count" data-i18n="sem4-c">9 courses</span></summary>
           <div class="sem-body">
             <p>CSC 2403 - Algorithm Design &amp; Analysis</p>
@@ -302,7 +456,7 @@
           </div>
         </details>
 
-        <details class="semester reveal">
+        <details class="semester">
           <summary><span class="sem-name" data-i18n="sem5-n">Summer 2025</span><span class="sem-count" data-i18n="sem5-c">6 courses</span></summary>
           <div class="sem-body">
             <p>BUS 4713 - Internship in Business</p>
@@ -314,7 +468,7 @@
           </div>
         </details>
 
-        <details class="semester reveal">
+        <details class="semester">
           <summary><span class="sem-name" data-i18n="sem6-n">Fall 2025</span><span class="sem-count" data-i18n="sem6-c">10 courses</span></summary>
           <div class="sem-body">
             <p>CSC 4804 - Senior Internship</p>
@@ -330,7 +484,7 @@
           </div>
         </details>
 
-        <details class="semester reveal">
+        <details class="semester">
           <summary><span class="sem-name" data-i18n="sem7-n">Spring 2026</span><span class="sem-count" data-i18n="sem7-c">8 courses</span></summary>
           <div class="sem-body">
             <p>CSC 3213 - Software Engineering</p>
@@ -345,8 +499,8 @@
         </details>
       </div>
 
-      <div class="tab-panel" id="grad">
-        <details class="semester reveal" open>
+      <div class="tab-panel" id="grad" role="tabpanel">
+        <details class="semester" open>
           <summary><span class="sem-name" data-i18n="gsem1-n">Summer 2026</span><span class="sem-count" data-i18n="gsem1-c">2 courses</span></summary>
           <div class="sem-body">
             <p>CSC 5073 - Advanced Computer Networks</p>
@@ -354,7 +508,7 @@
           </div>
         </details>
 
-        <details class="semester reveal">
+        <details class="semester">
           <summary><span class="sem-name" data-i18n="gsem2-n">Fall 2026</span><span class="sem-count" data-i18n="gsem2-c">4 courses</span></summary>
           <div class="sem-body">
             <p>CSC 5003 - Advanced Programming Languages</p>
@@ -364,7 +518,7 @@
           </div>
         </details>
 
-        <details class="semester reveal">
+        <details class="semester">
           <summary><span class="sem-name" data-i18n="gsem3-n">Spring 2027</span><span class="sem-count" data-i18n="gsem3-c">4 courses</span></summary>
           <div class="sem-body">
             <p>CSC 5013 - Data Mining Methods and Application</p>
@@ -381,16 +535,16 @@
       <h2 class="reveal"><span class="kicker" data-i18n="k-lang">How I communicate</span><span data-i18n="t-lang">Languages</span></h2>
       <div class="lang-list">
         <div class="lang reveal">
-          <div class="lang-head"><span data-i18n="lang1-n">🇧🇷 Portuguese</span><span class="lang-level" data-i18n="lang1-l">Native</span></div>
-          <div class="lang-bar"><div class="lang-fill" style="--w: 100%"></div></div>
+          <div class="lang-head"><span data-i18n="lang1-n">Portuguese</span><span class="lang-level" data-i18n="lang1-l">Native</span></div>
+          <div class="lang-bar" role="presentation"><div class="lang-fill" style="--w: 100%"></div></div>
         </div>
         <div class="lang reveal">
-          <div class="lang-head"><span data-i18n="lang2-n">🇺🇸 English</span><span class="lang-level" data-i18n="lang2-l">Fluent</span></div>
-          <div class="lang-bar"><div class="lang-fill" style="--w: 95%"></div></div>
+          <div class="lang-head"><span data-i18n="lang2-n">English</span><span class="lang-level" data-i18n="lang2-l">Fluent</span></div>
+          <div class="lang-bar" role="presentation"><div class="lang-fill" style="--w: 95%"></div></div>
         </div>
         <div class="lang reveal">
-          <div class="lang-head"><span data-i18n="lang3-n">🇪🇸 Spanish</span><span class="lang-level" data-i18n="lang3-l">Intermediate</span></div>
-          <div class="lang-bar"><div class="lang-fill" style="--w: 40%"></div></div>
+          <div class="lang-head"><span data-i18n="lang3-n">Spanish</span><span class="lang-level" data-i18n="lang3-l">Intermediate</span></div>
+          <div class="lang-bar" role="presentation"><div class="lang-fill" style="--w: 40%"></div></div>
         </div>
       </div>
     </section>
@@ -407,7 +561,7 @@
           <li><a href="https://pbasailfish.com/news/2025/1/14/baseball-pba-athletics-release-fall-2024-academic-achievements.aspx">President's List Fall 2024</a></li>
           <li><a href="https://pbasailfish.com/news/2025/6/13/baseball-pba-athletics-releases-spring-2025-academic-achievements.aspx">Provost's List Spring 2025</a></li>
         </ol>
-        <ol class="awards-list cont reveal">
+        <ol class="awards-list cont reveal" start="7">
           <li><a href="https://pbasailfish.com/news/2025/5/13/womens-tennis-tennis-earns-csc-academic-all-district-awards.aspx">CSC Academic All-District Awards 2025</a></li>
           <li><a href="https://pbasailfish.com/news/2025/6/20/baseball-132-sailfish-student-athletes-named-to-ssc-spring-honor-roll.aspx">SCC Commissioner's Honor Roll 2025</a></li>
           <li><a href="https://www.pba.edu/news/88-student-athletes-earn-d2-ada-academic-achievement-award/">ADA Academic Achievement Award 2025</a></li>
@@ -421,33 +575,39 @@
     <!-- ======= ABOUT ======= -->
     <section id="about">
       <h2 class="reveal"><span class="kicker" data-i18n="k-about">Who I am</span><span data-i18n="t-about">About Me</span></h2>
-      <div class="about-card reveal">
-        <p data-i18n="about-p1">I am originally from Belo Horizonte, Brazil, and currently live in West Palm Beach, Florida, where I completed my Bachelor of Science in Computer Science with a minor in Business Administration and am now pursuing an M.S. in Computer Science &amp; Artificial Intelligence at Palm Beach Atlantic University.</p>
+      <div class="card about-card reveal">
+        <p data-i18n="about-p1">I'm originally from Belo Horizonte, Brazil, and live in West Palm Beach, Florida. I completed my B.S. in Computer Science with a minor in Business Administration at Palm Beach Atlantic University in three years, graduating Summa Cum Laude, and I'm now pursuing an M.S. in Computer Science (AI) there.</p>
         <p data-i18n="about-p2">I have a strong passion for technology, statistics, and machine learning, which has driven my academic and professional pursuits in the field of computer science. Growing up in a family-owned real estate business also sparked my interest in business operations, marketing, and management.</p>
-        <p data-i18n="about-p3">Outside of academics, I am an NCAA student-athlete on PBA's women's tennis team. I enjoy staying active through tennis, skiing, and many outdoor activities. In my free time, I also enjoy traveling, cooking, and spending quality time with family, friends, and animals.</p>
+        <p data-i18n="about-p3">Outside the classroom, I'm the captain of PBA's NCAA Division II women's tennis team. I enjoy staying active through tennis, skiing, and many outdoor activities. In my free time, I also enjoy traveling, cooking, and spending quality time with family, friends, and animals.</p>
+        <p class="about-cta" data-i18n="about-p4">I'm looking for full-time Software Engineering, AI/ML, and Data roles starting July 2027.</p>
       </div>
     </section>
 
     <!-- ======= CONTACT ======= -->
     <section id="contact">
       <h2 class="reveal"><span class="kicker" data-i18n="k-contact">Let's talk</span><span data-i18n="t-contact">Contact</span></h2>
+      <p class="contact-intro reveal" data-i18n="contact-intro">Hiring for a full-time Software Engineering, AI/ML, or Data role starting July 2027? I'd love to hear from you.</p>
       <div class="contact-grid">
-        <div class="contact-card reveal">
-          <span class="contact-icon">📞</span>
+        <div class="card contact-card reveal">
+          <span class="contact-icon"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
+          <h3 data-i18n="contact-email-h">Email</h3>
+          <p><a href="mailto:viihborja@hotmail.com">viihborja@hotmail.com</a></p>
+        </div>
+        <div class="card contact-card reveal">
+          <span class="contact-icon"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
           <h3 data-i18n="contact-phone-h">Phone</h3>
           <p><a href="tel:+19545526762">+1 (954) 552-6762</a></p>
           <p><a href="tel:+5531984931809">+55 (31) 98493-1809</a></p>
         </div>
-        <div class="contact-card reveal">
-          <span class="contact-icon">✉️</span>
-          <h3 data-i18n="contact-email-h">Email</h3>
-          <p><a href="mailto:viihborja@hotmail.com">viihborja@hotmail.com</a></p>
-          <p><a href="mailto:borjavd@pba.edu">borjavd@pba.edu</a></p>
-        </div>
-        <div class="contact-card reveal">
-          <span class="contact-icon">💼</span>
+        <div class="card contact-card reveal">
+          <span class="contact-icon"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></span>
           <h3>LinkedIn</h3>
-          <p><a href="https://www.linkedin.com/in/virginia-borja-6930982a6">Virginia Borja</a></p>
+          <p><a href="https://www.linkedin.com/in/virginia-borja-6930982a6/">virginia-borja</a></p>
+        </div>
+        <div class="card contact-card reveal">
+          <span class="contact-icon"><svg aria-hidden="true"><use href="#i-github"/></svg></span>
+          <h3>GitHub</h3>
+          <p><a href="https://github.com/virginiaborja">virginiaborja</a></p>
         </div>
       </div>
     </section>
@@ -455,11 +615,11 @@
   </main>
 
   <footer>
-    <p data-i18n="footer">&copy; 2026 Virginia Borja. All rights reserved. Designed by: <a href="https://virginiaborja.github.io/webdeveloper/">Virginia Borja</a></p>
+    <p data-i18n="footer">&copy; 2026 Virginia Borja. All rights reserved. Designed and built by <a href="https://virginiaborja.github.io/webdeveloper/">Virginia Borja</a></p>
   </footer>
 
-  <button id="backToTop" aria-label="Back to top">↑</button>
+  <button type="button" id="backToTop" aria-label="Back to top"><svg aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
 
-  <script src="js/script.js"></script>
+  <script src="js/script.js" defer></script>
 </body>
 </html>
