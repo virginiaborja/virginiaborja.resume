@@ -3,6 +3,9 @@
 Usage (from the repo root):
     py tools/build_images.py                   # rebuild from images/myphoto.jpg
     py tools/build_images.py path/to/new.jpg   # replace the photo, then rebuild
+    py tools/build_images.py new.jpg --zoom 0.72 --top 0.04
+        --zoom: fraction of the photo kept for the round avatars (1 = full photo)
+        --top:  where that crop starts, as a fraction of the height from the top
 
 Outputs (all in images/):
     myphoto.jpg              square master copy (max 1000px)
@@ -117,13 +120,32 @@ def build_icons():
         icon.resize((size, size), Image.LANCZOS).save(IMG / name, optimize=True)
 
 
+def avatar_crop(photo, zoom, top):
+    if zoom >= 1:
+        return photo
+    side = int(photo.width * zoom)
+    left = (photo.width - side) // 2
+    y = min(int(photo.height * top), photo.height - side)
+    return photo.crop((left, y, left + side, y + side))
+
+
+def option(name, default):
+    if name in sys.argv:
+        return float(sys.argv[sys.argv.index(name) + 1])
+    return default
+
+
 def main():
-    src = Path(sys.argv[1]) if len(sys.argv) > 1 else IMG / "myphoto.jpg"
+    args = [a for i, a in enumerate(sys.argv[1:], 1)
+            if not a.startswith("--") and not sys.argv[i - 1].startswith("--")]
+    src = Path(args[0]) if args else IMG / "myphoto.jpg"
+    zoom, top = option("--zoom", 0.72), option("--top", 0.04)
     photo = square(Image.open(src))
     if photo.width > 1000:
         photo = photo.resize((1000, 1000), Image.LANCZOS)
     if src.resolve() != (IMG / "myphoto.jpg").resolve():
         photo.save(IMG / "myphoto.jpg", quality=90, optimize=True, progressive=True)
+    photo = avatar_crop(photo, zoom, top)
 
     for px in (336, 504):
         p = photo.resize((px, px), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=1, percent=40, threshold=2))

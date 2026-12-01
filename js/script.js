@@ -40,6 +40,7 @@ const I18N = {
 
     'k-xp': "Where I've worked", 't-xp': 'Experience',
     'xp-sm-t': 'Social Media Student Worker', 'xp-sm-d': 'Nov 2026 – Present',
+    'xp-sm-p': "Create and schedule content highlighting the School of Liberal Arts and Sciences' students, faculty and events across its social media channels to increase engagement with the PBA community.",
     'xp-web-t': 'Web Designer &amp; Developer', 'xp-web-d': 'Aug 2025 – Present',
     'xp-web-p': 'Build and maintain university websites in WordPress, HTML and CSS, partnering with departments across campus. Built a Python/Flask tool that streamlines web change requests: it checks each requested edit against the live page, validates deadlines, and routes requests to the web team. I also write articles for PBA News.',
     'xp-inter-t': 'AI &amp; Software Engineering Intern', 'xp-inter-d': 'May – Aug 2026',
@@ -123,6 +124,7 @@ const I18N = {
 
     'k-xp': 'Onde já trabalhei', 't-xp': 'Experiência',
     'xp-sm-t': 'Assistente de Mídias Sociais', 'xp-sm-d': 'nov 2026 – atual',
+    'xp-sm-p': 'Crio e programo conteúdos que destacam os estudantes, professores e eventos da School of Liberal Arts and Sciences em seus canais de mídias sociais, para aumentar o engajamento com a comunidade da PBA.',
     'xp-web-t': 'Web Designer &amp; Desenvolvedora', 'xp-web-d': 'ago 2025 – atual',
     'xp-web-p': 'Desenvolvo e mantenho sites da universidade em WordPress, HTML e CSS, em parceria com departamentos de todo o campus. Criei uma ferramenta em Python/Flask que agiliza as solicitações de alteração no site: ela compara cada edição solicitada com a página publicada, valida os prazos e encaminha as solicitações para a equipe web. Também escrevo artigos para o PBA News.',
     'xp-inter-t': 'Estagiária de Engenharia de Software e IA', 'xp-inter-d': 'mai – ago 2026',
@@ -206,6 +208,7 @@ const I18N = {
 
     'k-xp': 'Dónde he trabajado', 't-xp': 'Experiencia',
     'xp-sm-t': 'Asistente de Redes Sociales', 'xp-sm-d': 'nov 2026 – actualidad',
+    'xp-sm-p': 'Creo y programo contenido que destaca a los estudiantes, profesores y eventos de la School of Liberal Arts and Sciences en sus redes sociales, para aumentar la participación de la comunidad de PBA.',
     'xp-web-t': 'Diseñadora y Desarrolladora Web', 'xp-web-d': 'ago 2025 – actualidad',
     'xp-web-p': 'Desarrollo y mantengo los sitios web de la universidad en WordPress, HTML y CSS, en colaboración con departamentos de todo el campus. Creé una herramienta en Python/Flask que agiliza las solicitudes de cambios web: compara cada edición solicitada con la página publicada, valida los plazos y deriva las solicitudes al equipo web. También escribo artículos para PBA News.',
     'xp-inter-t': 'Pasante de Ingeniería de Software e IA', 'xp-inter-d': 'may – ago 2026',
