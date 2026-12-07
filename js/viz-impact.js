@@ -48,7 +48,7 @@
         <p class="big">${n(T.rows)}</p>
         <h3>${t("i-db-h")}</h3><p>${t("i-db-p")}</p>
         <div class="viz"><div class="stat-chips">
-          <span><b>${T.tables}</b>${t("i-tables")}</span><span><b>${T.relationships}</b>${t("i-rels")}</span><span><b>${T.queries}</b>${t("i-queries")}</span><span><b>${T.platforms}</b>${t("i-platforms")}</span>
+          <span><b>${T.tables}</b>${t("i-tables")}</span><span><b>${T.relationships}</b>${t("i-rels")}</span><span><b>${T.queries}</b>${t("i-queries")}</span><span><b>${T.platforms}</b>${t("i-platforms")}: ${T.platformNames.join(", ")}</span>
         </div></div>`) +
       tile("", "web", t("i-code-ctx"), `
         <p class="big">${K.users}<small>+</small></p>

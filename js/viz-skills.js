@@ -1,4 +1,4 @@
-/* Skills — a radial network (rows of marks on phones). Outer ring: every skill on the résumé, grouped as the
+/* Skills — a radial network. Outer ring: every skill on the résumé, grouped as the
    résumé groups them. Inner ring: the roles, projects and courses that used them.
    A skill's dot size = the number of those links. Nothing is self-rated. */
 (function () {
@@ -27,7 +27,8 @@
   let pinned = null, nodeSel, linkSel, cN, cL, cT;
 
   /* ----- layout (fixed; independent of language) ----- */
-  const S = 780, C = S / 2, RK = 212, RS = 96, GAP = 0.09;
+  const GAP = 0.09, narrow = window.matchMedia("(max-width: 720px)");
+  let S = 780, C = S / 2, RK = 212, RS = 96, LBL = 132;
   const unit = (Math.PI * 2 - GAP * R.skills.length) / skills.length;
   let a = -Math.PI / 2 + GAP / 2;
   const groups = R.skills.map((g) => {
@@ -44,47 +45,18 @@
   const pt = (ang, r) => [C + Math.cos(ang) * r, C + Math.sin(ang) * r];
   const rSkill = (d) => (d.links.length ? 4 + 2.3 * d.links.length : 3.5);
 
-  /* Phones: the ring cannot hold 38 readable labels, so the same links are drawn as rows.
-     One row per skill, one mark per role, project or course that used it. */
-  const narrow = window.matchMedia("(max-width: 720px)");
-  const ORDER = { role: 0, project: 1, course: 2 };
-  function renderRows() {
-    document.getElementById("skillKey").innerHTML = ["role", "project", "course"].map((k) => `<span class="viz-key"><i class="k k-${k}"></i>${VR.t("k-" + k)}</span>`).join("");
-    caption.innerHTML = "";
-    host.classList.add("rows");
-    host.innerHTML = R.skills.map((g) => `
-      <div class="sk-group">
-        <h3>${VR.t(GROUP_KEY[g.group])}</h3>
-        ${g.items.map((name) => {
-          const sk = byName.get(name), ls = sk.links.slice().sort((p, q) => ORDER[p.source.type] - ORDER[q.source.type]);
-          return `
-          <button type="button" class="sk-row" data-skill="${VR.esc(name)}" aria-expanded="false">
-            <span class="sk-name">${VR.esc(skillName(sk))}</span>
-            <span class="sk-marks" aria-hidden="true">${ls.map((l) => `<i class="k k-${l.source.type}"></i>`).join("")}</span>
-            <span class="sk-n">${ls.length}</span>
-          </button>
-          <ul class="sk-detail" hidden>${ls.map((l) => `<li><i class="k k-${l.source.type}"></i><span>${VR.esc(title(l.source))}</span></li>`).join("")}</ul>`;
-        }).join("")}
-      </div>`).join("");
-    host.querySelectorAll(".sk-row").forEach((row) => row.addEventListener("click", () => {
-      const open = row.getAttribute("aria-expanded") === "true";
-      host.querySelectorAll(".sk-row[aria-expanded=true]").forEach((r) => { r.setAttribute("aria-expanded", "false"); r.nextElementSibling.hidden = true; });
-      if (!open) { row.setAttribute("aria-expanded", "true"); row.nextElementSibling.hidden = false; }
-    }));
-  }
-
   function render() {
-    const lede = document.querySelector("#skillViz .viz-lede");
-    if (lede) lede.innerHTML = VR.t(narrow.matches ? "k-lede-m" : "k-lede");
-    if (narrow.matches) return renderRows();
-    host.classList.remove("rows");
+    /* Phones get the same ring, drawn with a tighter radius and larger type so it stays legible when scaled down. */
+    const compact = narrow.matches;
+    RK = compact ? 172 : 212; RS = compact ? 80 : 96; LBL = compact ? 196 : 132; S = compact ? 2 * (RK + LBL + 22) : 780; C = S / 2;
+    host.classList.toggle("compact", compact);
     document.getElementById("skillKey").innerHTML = ["skill", "role", "project", "course"].map((k) => `<span class="viz-key"><i class="k k-${k}"></i>${VR.t("k-" + k)}</span>`).join("");
     d3.select(host).selectAll("*").remove();
     const svg = d3.select(host).append("svg").attr("viewBox", `0 0 ${S} ${S}`).attr("role", "group").attr("aria-label", VR.tx("t-skills"));
     svg.on("click", (e) => { if (e.target === svg.node()) pin(null); });
     const defs = svg.append("defs"), gG = svg.append("g").attr("aria-hidden", "true");
     groups.forEach((g, i) => {
-      const r = RK + 132, flip = Math.sin((g.start + g.end) / 2) > 0;
+      const r = RK + LBL, flip = Math.sin((g.start + g.end) / 2) > 0;
       const [x0, y0] = pt(flip ? g.end : g.start, r), [x1, y1] = pt(flip ? g.start : g.end, r);
       const d = `M${x0},${y0} A${r},${r} 0 0 ${flip ? 0 : 1} ${x1},${y1}`;
       gG.append("path").attr("class", "group-arc").attr("d", d);
@@ -94,8 +66,8 @@
     });
 
     linkSel = svg.append("g").selectAll("path").data(links).join("path").attr("class", "link").attr("d", (l) => {
-      const [x0, y0] = pt(l.source.angle, RS + 9), [c0x, c0y] = pt(l.source.angle, RS + 62);
-      const [c1x, c1y] = pt(l.skill.angle, RK - 78), [x1, y1] = pt(l.skill.angle, RK - rSkill(l.skill));
+      const [x0, y0] = pt(l.source.angle, RS + 9), [c0x, c0y] = pt(l.source.angle, RS + (RK - RS) * 0.53);
+      const [c1x, c1y] = pt(l.skill.angle, RK - (RK - RS) * 0.67), [x1, y1] = pt(l.skill.angle, RK - rSkill(l.skill));
       return `M${x0},${y0} C${c0x},${c0y} ${c1x},${c1y} ${x1},${y1}`;
     });
 

@@ -538,7 +538,7 @@ window.RESUME = {
         "Team outcome: these pages were improved by PBA's web team, and the figures do not isolate one person's effect. Source: PBA's program SEO report, year over year."
     },
     properties: { count: 40, occupancyGain: 19.5 },
-    tennisDb: { rows: 191411, tables: 13, relationships: 16, queries: 16, platforms: 2 },
+    tennisDb: { rows: 191411, tables: 13, relationships: 16, queries: 16, platforms: 2, platformNames: ["Microsoft Access", "MySQL"] },
     codeathon: { team: 13, users: 600 },
     degree: { years: 3, typical: 4 },
     writing: { articles: 7, sites: 6 }
