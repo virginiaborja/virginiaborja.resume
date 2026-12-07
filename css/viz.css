@@ -274,3 +274,5 @@
   .xp-flash { animation: none; outline: 3px solid var(--accent); }
 }
 @media print { .viz-card, #impact, .viz-tip { display: none !important; } }
+.tile-cta { margin: 0.75rem 0 1.1rem; }
+@media print { .tile-cta { display: none; } }

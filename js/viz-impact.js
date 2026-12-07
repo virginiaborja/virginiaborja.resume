@@ -17,6 +17,7 @@
         <p class="big">300<small>+</small></p>
         <h3>${t("i-pages-h")}</h3>
         <p>${t("i-pages-p", { n: P.total })}</p>
+        <div class="tile-cta"><a class="btn-gh" href="https://virginiaborja.github.io/webdeveloper/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-external"/></svg><span>${t("i-pages-btn")}</span></a></div>
         <div class="pages-layout">
           <div class="waffle" id="waffle" role="img" aria-label="${P.total}">${P.collections.map((c, ci) => `<i data-c="${ci}"></i>`.repeat(c.count)).join("")}</div>
           <div class="hbars" id="pageBars">${P.collections.map((c, ci) => `

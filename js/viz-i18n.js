@@ -17,7 +17,7 @@ const VIZ_I18N = {
 
     'i-pages-ctx': 'Web · Palm Beach Atlantic University', 'i-pages-h': 'university webpages created, redesigned or updated',
     'i-pages-p': "As a Web Designer & Developer on PBA's web team. One square is one page: {n} catalogued as of December 2026. Hover or tap a category to find its pages.",
-    'i-pages-of': '{c} of {n} pages',
+    'i-pages-of': '{c} of {n} pages', 'i-pages-btn': 'View my web portfolio',
     'col-0': 'Student Stories', 'col-1': 'B.S. program pages', 'col-2': 'Minor pages', 'col-3': 'Rinker College of Business faculty', 'col-4': 'B.A. program pages',
     'col-5': 'Financial Aid', 'col-6': 'Additional pages', 'col-7': 'Housing', 'col-8': 'Arts performances & events',
     'i-seo-ctx': 'Web · Team outcome', 'i-seo-h': 'organic sessions on B.S. program pages, year over year',
@@ -69,7 +69,7 @@ const VIZ_I18N = {
 
     'i-pages-ctx': 'Web · Palm Beach Atlantic University', 'i-pages-h': 'páginas da universidade criadas, redesenhadas ou atualizadas',
     'i-pages-p': 'Como Web Designer e Desenvolvedora na equipe web da PBA. Cada quadrado é uma página: {n} catalogadas até dezembro de 2026. Passe o mouse ou toque em uma categoria para encontrar suas páginas.',
-    'i-pages-of': '{c} de {n} páginas',
+    'i-pages-of': '{c} de {n} páginas', 'i-pages-btn': 'Ver meu portfólio web',
     'col-0': 'Histórias de Alunos', 'col-1': 'Páginas de cursos B.S.', 'col-2': 'Páginas de minors', 'col-3': 'Docentes do Rinker College of Business', 'col-4': 'Páginas de cursos B.A.',
     'col-5': 'Auxílio Financeiro', 'col-6': 'Páginas adicionais', 'col-7': 'Moradia', 'col-8': 'Apresentações e eventos de artes',
     'i-seo-ctx': 'Web · Resultado da equipe', 'i-seo-h': 'sessões orgânicas nas páginas de cursos B.S., ano a ano',
@@ -121,7 +121,7 @@ const VIZ_I18N = {
 
     'i-pages-ctx': 'Web · Palm Beach Atlantic University', 'i-pages-h': 'páginas de la universidad creadas, rediseñadas o actualizadas',
     'i-pages-p': 'Como Diseñadora y Desarrolladora Web en el equipo web de PBA. Cada cuadrado es una página: {n} catalogadas a diciembre de 2026. Pasa el cursor o toca una categoría para encontrar sus páginas.',
-    'i-pages-of': '{c} de {n} páginas',
+    'i-pages-of': '{c} de {n} páginas', 'i-pages-btn': 'Ver mi portafolio web',
     'col-0': 'Historias de Estudiantes', 'col-1': 'Páginas de programas B.S.', 'col-2': 'Páginas de minors', 'col-3': 'Profesorado del Rinker College of Business', 'col-4': 'Páginas de programas B.A.',
     'col-5': 'Ayuda Financiera', 'col-6': 'Páginas adicionales', 'col-7': 'Alojamiento', 'col-8': 'Espectáculos y eventos de artes',
     'i-seo-ctx': 'Web · Resultado del equipo', 'i-seo-h': 'sesiones orgánicas en las páginas de programas B.S., interanual',
