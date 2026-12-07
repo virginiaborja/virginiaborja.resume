@@ -1,4 +1,4 @@
-/* Skills — a radial network. Outer ring: every skill on the résumé, grouped as the
+/* Skills — a radial network (rows of marks on phones). Outer ring: every skill on the résumé, grouped as the
    résumé groups them. Inner ring: the roles, projects and courses that used them.
    A skill's dot size = the number of those links. Nothing is self-rated. */
 (function () {
@@ -44,7 +44,40 @@
   const pt = (ang, r) => [C + Math.cos(ang) * r, C + Math.sin(ang) * r];
   const rSkill = (d) => (d.links.length ? 4 + 2.3 * d.links.length : 3.5);
 
+  /* Phones: the ring cannot hold 38 readable labels, so the same links are drawn as rows.
+     One row per skill, one mark per role, project or course that used it. */
+  const narrow = window.matchMedia("(max-width: 720px)");
+  const ORDER = { role: 0, project: 1, course: 2 };
+  function renderRows() {
+    document.getElementById("skillKey").innerHTML = ["role", "project", "course"].map((k) => `<span class="viz-key"><i class="k k-${k}"></i>${VR.t("k-" + k)}</span>`).join("");
+    caption.innerHTML = "";
+    host.classList.add("rows");
+    host.innerHTML = R.skills.map((g) => `
+      <div class="sk-group">
+        <h3>${VR.t(GROUP_KEY[g.group])}</h3>
+        ${g.items.map((name) => {
+          const sk = byName.get(name), ls = sk.links.slice().sort((p, q) => ORDER[p.source.type] - ORDER[q.source.type]);
+          return `
+          <button type="button" class="sk-row" data-skill="${VR.esc(name)}" aria-expanded="false">
+            <span class="sk-name">${VR.esc(skillName(sk))}</span>
+            <span class="sk-marks" aria-hidden="true">${ls.map((l) => `<i class="k k-${l.source.type}"></i>`).join("")}</span>
+            <span class="sk-n">${ls.length}</span>
+          </button>
+          <ul class="sk-detail" hidden>${ls.map((l) => `<li><i class="k k-${l.source.type}"></i><span>${VR.esc(title(l.source))}</span></li>`).join("")}</ul>`;
+        }).join("")}
+      </div>`).join("");
+    host.querySelectorAll(".sk-row").forEach((row) => row.addEventListener("click", () => {
+      const open = row.getAttribute("aria-expanded") === "true";
+      host.querySelectorAll(".sk-row[aria-expanded=true]").forEach((r) => { r.setAttribute("aria-expanded", "false"); r.nextElementSibling.hidden = true; });
+      if (!open) { row.setAttribute("aria-expanded", "true"); row.nextElementSibling.hidden = false; }
+    }));
+  }
+
   function render() {
+    const lede = document.querySelector("#skillViz .viz-lede");
+    if (lede) lede.innerHTML = VR.t(narrow.matches ? "k-lede-m" : "k-lede");
+    if (narrow.matches) return renderRows();
+    host.classList.remove("rows");
     document.getElementById("skillKey").innerHTML = ["skill", "role", "project", "course"].map((k) => `<span class="viz-key"><i class="k k-${k}"></i>${VR.t("k-" + k)}</span>`).join("");
     d3.select(host).selectAll("*").remove();
     const svg = d3.select(host).append("svg").attr("viewBox", `0 0 ${S} ${S}`).attr("role", "group").attr("aria-label", VR.tx("t-skills"));
@@ -112,4 +145,5 @@
   function pin(n) { pinned = n; highlight(n); }
 
   VR.register(render);
+  narrow.addEventListener("change", render);
 })();

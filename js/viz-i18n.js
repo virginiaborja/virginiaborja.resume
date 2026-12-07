@@ -16,7 +16,7 @@ const VIZ_I18N = {
     'lane-edu': 'Education', 'lane-ten': 'NCAA D2 Tennis', 'tr-bs': 'B.S. Computer Science', 'tr-ms': 'M.S. Computer Science (AI)', 'tr-tennis': "PBA women's tennis",
 
     'i-pages-ctx': 'Web · Palm Beach Atlantic University', 'i-pages-h': 'university webpages created, redesigned or updated',
-    'i-pages-p': "As a Web Designer & Developer on PBA's web team. One square is one page: {n} catalogued as of December 2026. Hover or tap a category to find its pages.",
+    'i-pages-p': "As a Web Designer & Developer on PBA's web team. One square is one page. Hover or tap a category to find its pages.",
     'i-pages-of': '{c} of {n} pages', 'i-pages-btn': 'View my web portfolio',
     'col-0': 'Student Stories', 'col-1': 'B.S. program pages', 'col-2': 'Minor pages', 'col-3': 'Rinker College of Business faculty', 'col-4': 'B.A. program pages',
     'col-5': 'Financial Aid', 'col-6': 'Additional pages', 'col-7': 'Housing', 'col-8': 'Arts performances & events',
@@ -34,6 +34,7 @@ const VIZ_I18N = {
     'i-wr-ctx': 'Communication · Beyond the code', 'i-wr-h': 'published articles and external websites',
     'i-wr-p': 'Stories written for PBA News, and websites for businesses, a charity tournament and an internship beyond the university.', 'i-articles': 'articles', 'i-sites': 'websites',
 
+    'k-lede-m': 'Each skill is linked to the roles, projects and courses on this résumé that put it to work, with one mark for each. Tap a skill to see them.',
     'k-lede': 'Each skill is linked to the roles, projects and courses on this résumé that put it to work. The size of a dot is simply how many of those there are. Hover or select a dot to trace it.',
     'k-center': 'skills on my résumé', 'k-place': 'place used', 'k-places': 'places used', 'k-skills': 'skills used',
     'k-skill': 'Skill', 'k-role': 'Role', 'k-project': 'Project', 'k-course': 'Course',
@@ -68,7 +69,7 @@ const VIZ_I18N = {
     'lane-edu': 'Formação', 'lane-ten': 'Tênis NCAA D2', 'tr-bs': 'Bacharelado em Ciência da Computação', 'tr-ms': 'Mestrado em Ciência da Computação (IA)', 'tr-tennis': 'Tênis feminino da PBA',
 
     'i-pages-ctx': 'Web · Palm Beach Atlantic University', 'i-pages-h': 'páginas da universidade criadas, redesenhadas ou atualizadas',
-    'i-pages-p': 'Como Web Designer e Desenvolvedora na equipe web da PBA. Cada quadrado é uma página: {n} catalogadas até dezembro de 2026. Passe o mouse ou toque em uma categoria para encontrar suas páginas.',
+    'i-pages-p': 'Como Web Designer e Desenvolvedora na equipe web da PBA. Cada quadrado é uma página. Passe o mouse ou toque em uma categoria para encontrar suas páginas.',
     'i-pages-of': '{c} de {n} páginas', 'i-pages-btn': 'Ver meu portfólio web',
     'col-0': 'Histórias de Alunos', 'col-1': 'Páginas de cursos B.S.', 'col-2': 'Páginas de minors', 'col-3': 'Docentes do Rinker College of Business', 'col-4': 'Páginas de cursos B.A.',
     'col-5': 'Auxílio Financeiro', 'col-6': 'Páginas adicionais', 'col-7': 'Moradia', 'col-8': 'Apresentações e eventos de artes',
@@ -86,6 +87,7 @@ const VIZ_I18N = {
     'i-wr-ctx': 'Comunicação · Além do código', 'i-wr-h': 'artigos publicados e sites externos',
     'i-wr-p': 'Matérias escritas para o PBA News e sites para empresas, um torneio beneficente e um estágio fora da universidade.', 'i-articles': 'artigos', 'i-sites': 'sites',
 
+    'k-lede-m': 'Cada habilidade está ligada às experiências, projetos e disciplinas deste currículo em que foi usada, com uma marca para cada. Toque em uma habilidade para vê-las.',
     'k-lede': 'Cada habilidade está ligada às experiências, projetos e disciplinas deste currículo em que foi usada. O tamanho do ponto é simplesmente a quantidade dessas ligações. Passe o mouse ou selecione um ponto para acompanhá-lo.',
     'k-center': 'habilidades no currículo', 'k-place': 'uso', 'k-places': 'usos', 'k-skills': 'habilidades usadas',
     'k-skill': 'Habilidade', 'k-role': 'Experiência', 'k-project': 'Projeto', 'k-course': 'Disciplina',
@@ -120,7 +122,7 @@ const VIZ_I18N = {
     'lane-edu': 'Educación', 'lane-ten': 'Tenis NCAA D2', 'tr-bs': 'Grado en Ciencias de la Computación', 'tr-ms': 'Máster en Ciencias de la Computación (IA)', 'tr-tennis': 'Tenis femenino de PBA',
 
     'i-pages-ctx': 'Web · Palm Beach Atlantic University', 'i-pages-h': 'páginas de la universidad creadas, rediseñadas o actualizadas',
-    'i-pages-p': 'Como Diseñadora y Desarrolladora Web en el equipo web de PBA. Cada cuadrado es una página: {n} catalogadas a diciembre de 2026. Pasa el cursor o toca una categoría para encontrar sus páginas.',
+    'i-pages-p': 'Como Diseñadora y Desarrolladora Web en el equipo web de PBA. Cada cuadrado es una página. Pasa el cursor o toca una categoría para encontrar sus páginas.',
     'i-pages-of': '{c} de {n} páginas', 'i-pages-btn': 'Ver mi portafolio web',
     'col-0': 'Historias de Estudiantes', 'col-1': 'Páginas de programas B.S.', 'col-2': 'Páginas de minors', 'col-3': 'Profesorado del Rinker College of Business', 'col-4': 'Páginas de programas B.A.',
     'col-5': 'Ayuda Financiera', 'col-6': 'Páginas adicionales', 'col-7': 'Alojamiento', 'col-8': 'Espectáculos y eventos de artes',
@@ -138,6 +140,7 @@ const VIZ_I18N = {
     'i-wr-ctx': 'Comunicación · Más allá del código', 'i-wr-h': 'artículos publicados y sitios web externos',
     'i-wr-p': 'Historias escritas para PBA News y sitios web para empresas, un torneo benéfico y una pasantía fuera de la universidad.', 'i-articles': 'artículos', 'i-sites': 'sitios web',
 
+    'k-lede-m': 'Cada habilidad está vinculada a las experiencias, proyectos y cursos de este currículum donde se utilizó, con una marca por cada uno. Toca una habilidad para verlos.',
     'k-lede': 'Cada habilidad está vinculada a las experiencias, proyectos y cursos de este currículum donde se utilizó. El tamaño del punto es simplemente cuántos vínculos tiene. Pasa el cursor o selecciona un punto para seguirlo.',
     'k-center': 'habilidades en mi currículum', 'k-place': 'uso', 'k-places': 'usos', 'k-skills': 'habilidades usadas',
     'k-skill': 'Habilidad', 'k-role': 'Experiencia', 'k-project': 'Proyecto', 'k-course': 'Curso',
