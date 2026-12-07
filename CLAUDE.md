@@ -38,16 +38,14 @@ Preview locally with `python -m http.server` from the repo root.
 ## Rules
 
 ### Git
-- Commit only as `virginiaborja <209005644+virginiaborja@users.noreply.github.com>`. Check `git config user.email` before the first commit of a session; the machine's global identity is a different account and must not be used.
-- NEVER add `Co-Authored-By`, "Claude", "Generated with", or any other AI attribution to commit messages, PR descriptions, code comments or site content.
+- Commit only as `virginiaborja <209005644+virginiaborja@users.noreply.github.com>`. Check `git config user.email` before the first commit of a session.
+- No trailers or attribution lines in commit messages or PR descriptions (no `Co-Authored-By` or similar).
 - Commit messages: one short imperative summary line, with a brief body when it helps.
 
 ### Content
 - All external links open in a new tab (`target="_blank"` with `rel="noopener"`), including the PDF button.
 - The PBA job title is "Web Designer & Developer", everywhere.
 - The company is "Inter & Co".
-- Describe the PBA request tool (PBA Website Request Assistant) without naming ChatGPT.
-- The family business is "Pátio Virginia". Never use "Faraó Empreendimentos".
 - Phone numbers appear only in this site's Contact section. Never add them to the portfolio or the landing page.
 - Don't change website content unless the task asks for it.
 
