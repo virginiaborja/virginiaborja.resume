@@ -31,6 +31,7 @@ Preview locally with `python -m http.server` from the repo root.
 - **Every visible text change needs English, Portuguese and Spanish.**
 - Translations live in the `I18N` object in `js/script.js`, which has three dictionaries: `en`, `pt` and `es`. The English text is also written in `index.html` as the default. A text change therefore touches four places: the HTML, `I18N.en`, `I18N.pt` and `I18N.es`.
 - The graphs read their facts from `data/resume.js` and their wording from `js/viz-i18n.js`. When a role, date, course, skill or award changes in `index.html`, update `data/resume.js` too; graph wording needs all three languages in `js/viz-i18n.js`.
+- The graph files are loaded with a `?v=N` query string in `index.html` (`css/viz.css`, `data/resume.js`, `js/viz-*.js`). Raise N on all of them whenever any of those files changes, or returning visitors keep the cached old version.
 - New text needs a `data-i18n` key on its element and an entry with that key in all three dictionaries.
 - Official names (companies, schools, project names, awards) stay in English.
 - When an experience, project or skill changes here, check whether the same fact appears on the portfolio or landing page in `virginiaborja.github.io` and keep them consistent.
