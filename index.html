@@ -41,6 +41,7 @@
   <link rel="preload" as="image" type="image/webp" imagesrcset="images/profile-336.webp 336w, images/profile-504.webp 504w" imagesizes="168px">
 
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/viz.css">
 </head>
 
 <body>
@@ -66,12 +67,13 @@
 
       <div class="nav-links" id="navLinks">
         <a href="#experience" data-i18n="nav-xp">Experience</a>
+        <a href="#impact" data-i18n="nav-impact">Impact</a>
         <a href="#projects" data-i18n="nav-projects">Projects</a>
         <a href="#skills" data-i18n="nav-skills">Skills</a>
         <a href="#education" data-i18n="nav-edu">Education</a>
         <a href="#courses" data-i18n="nav-courses">Courses</a>
-        <a href="#languages" data-i18n="nav-lang">Languages</a>
         <a href="#awards" data-i18n="nav-awards">Awards</a>
+        <a href="#languages" data-i18n="nav-lang">Languages</a>
         <a href="#about" data-i18n="nav-about">About Me</a>
         <a href="#contact" data-i18n="nav-contact">Contact</a>
       </div>
@@ -115,11 +117,12 @@
         <span id="typewriter" aria-hidden="true"></span><span class="caret" aria-hidden="true">|</span>
       </p>
 
-      <div class="hero-stats">
-        <div class="stat"><strong data-i18n="stat1-t">Bachelor's</strong><span data-i18n="stat1-s">Computer Science &amp; Business</span></div>
-        <div class="stat"><strong data-i18n="stat2-t">Master's</strong><span data-i18n="stat2-s">Computer Science &amp; AI</span></div>
-        <div class="stat"><strong>GPA</strong><span>3.98 · Summa Cum Laude</span></div>
-        <div class="stat"><strong>NCAA</strong><span data-i18n="stat4-s">D2 Women's Tennis Captain</span></div>
+      <div class="hero-stats" id="heroStats">
+        <div class="stat"><strong data-count="3.98" data-dec="2">3.98</strong><span data-i18n="s-ug">Undergraduate GPA</span></div>
+        <div class="stat"><strong data-count="4.0" data-dec="1">4.0</strong><span data-i18n="s-gr">Graduate GPA</span></div>
+        <div class="stat"><strong data-count="8" data-dec="0">8</strong><span data-i18n="s-roles">Professional roles</span></div>
+        <div class="stat"><strong data-count="3" data-dec="0">3</strong><span data-i18n="s-langs">Languages</span></div>
+        <div class="stat"><strong data-count="300" data-dec="0" data-suffix="+">300+</strong><span data-i18n="s-pages">Webpages created or updated</span></div>
       </div>
 
       <div class="hero-cta">
@@ -138,6 +141,7 @@
     <!-- ======= EXPERIENCE ======= -->
     <section id="experience">
       <h2 class="reveal"><span class="kicker" data-i18n="k-xp">Where I've worked</span><span data-i18n="t-xp">Experience</span></h2>
+
       <div class="xp-timeline">
 
         <article class="xp-item reveal">
@@ -265,6 +269,26 @@
         </article>
 
       </div>
+
+      <div class="card viz-card reveal" id="careerViz" style="margin-top:1.6rem;margin-bottom:0">
+        <p class="viz-lede" id="careerLede"></p>
+        <div class="viz-toolbar">
+          <div class="viz-seg" role="group" id="rangeSeg">
+            <button type="button" data-range="all" aria-pressed="true" data-i18n="c-full">Full journey</button>
+            <button type="button" data-range="recent" aria-pressed="false" data-i18n="c-zoom">Zoom 2025–26</button>
+          </div>
+          <div class="viz-legend" id="careerLegend" role="group"></div>
+        </div>
+        <div id="loadChart" class="viz-chart"></div>
+        <div id="ganttChart" class="viz-chart"></div>
+        <p class="viz-note" data-i18n="c-note">Bars are proportional to duration. Select a role to jump to its details above.</p>
+      </div>
+    </section>
+
+    <!-- ======= IMPACT ======= -->
+    <section id="impact">
+      <h2 class="reveal"><span class="kicker" data-i18n="k-impact">What it added up to</span><span data-i18n="t-impact">Impact</span></h2>
+      <div class="bento" id="bento"></div>
     </section>
 
     <!-- ======= PROJECTS ======= -->
@@ -350,6 +374,14 @@
     <!-- ======= SKILLS ======= -->
     <section id="skills">
       <h2 class="reveal"><span class="kicker" data-i18n="k-skills">What I work with</span><span data-i18n="t-skills">Skills</span></h2>
+
+      <div class="card viz-card reveal" id="skillViz">
+        <p class="viz-lede" data-i18n="k-lede"></p>
+        <div class="viz-legend viz-legend-static" id="skillKey"></div>
+        <div id="skillNet" class="skill-net"></div>
+        <p class="viz-caption" id="skillCaption" aria-live="polite"></p>
+      </div>
+
       <div class="skills-grid">
         <div class="card skill-group reveal">
           <h3 data-i18n="sk-lang">Languages</h3>
@@ -413,6 +445,8 @@
     <!-- ======= COURSES ======= -->
     <section id="courses">
       <h2 class="reveal"><span class="kicker" data-i18n="k-courses">What I've taken</span><span data-i18n="t-courses">Courses</span></h2>
+
+
 
       <div class="course-tabs reveal" role="tablist">
         <button type="button" class="tab-btn active" role="tab" aria-selected="true" aria-controls="undergrad" data-tab="undergrad" data-i18n="tab-ug">Undergraduate</button>
@@ -549,24 +583,17 @@
           </div>
         </details>
       </div>
-    </section>
 
-    <!-- ======= LANGUAGES ======= -->
-    <section id="languages">
-      <h2 class="reveal"><span class="kicker" data-i18n="k-lang">How I communicate</span><span data-i18n="t-lang">Languages</span></h2>
-      <div class="lang-list">
-        <div class="lang reveal">
-          <div class="lang-head"><span data-i18n="lang1-n">Portuguese</span><span class="lang-level" data-i18n="lang1-l">Native</span></div>
-          <div class="lang-bar" role="presentation"><div class="lang-fill" style="--w: 100%"></div></div>
+      <div class="card viz-card reveal" id="courseViz" style="margin-top:1.6rem;margin-bottom:0">
+        <p class="viz-lede" id="acadLede"></p>
+        <div class="viz-toolbar">
+          <div class="viz-legend" id="acadLegend" role="group"></div>
+          <div class="viz-legend viz-legend-static" id="statusKey"></div>
         </div>
-        <div class="lang reveal">
-          <div class="lang-head"><span data-i18n="lang2-n">English</span><span class="lang-level" data-i18n="lang2-l">Fluent</span></div>
-          <div class="lang-bar" role="presentation"><div class="lang-fill" style="--w: 95%"></div></div>
-        </div>
-        <div class="lang reveal">
-          <div class="lang-head"><span data-i18n="lang3-n">Spanish</span><span class="lang-level" data-i18n="lang3-l">Intermediate</span></div>
-          <div class="lang-bar" role="presentation"><div class="lang-fill" style="--w: 40%"></div></div>
-        </div>
+        <div class="grid-heads" id="gridHeads" aria-hidden="true"></div>
+        <div id="courseGrid" class="course-grid"></div>
+        <p class="honor-key"><i></i><span data-i18n="a-honor"></span></p>
+        <div id="mixBar" class="mix"></div>
       </div>
     </section>
 
@@ -593,9 +620,46 @@
       </div>
     </section>
 
+    <!-- ======= LANGUAGES ======= -->
+    <section id="languages">
+      <h2 class="reveal"><span class="kicker" data-i18n="k-lang">How I communicate</span><span data-i18n="t-lang">Languages</span></h2>
+      <div class="lang-list">
+        <div class="lang reveal">
+          <div class="lang-head"><span data-i18n="lang1-n">Portuguese</span><span class="lang-level" data-i18n="lang1-l">Native</span></div>
+          <div class="lang-bar" role="presentation"><div class="lang-fill" style="--w: 100%"></div></div>
+        </div>
+        <div class="lang reveal">
+          <div class="lang-head"><span data-i18n="lang2-n">English</span><span class="lang-level" data-i18n="lang2-l">Fluent</span></div>
+          <div class="lang-bar" role="presentation"><div class="lang-fill" style="--w: 95%"></div></div>
+        </div>
+        <div class="lang reveal">
+          <div class="lang-head"><span data-i18n="lang3-n">Spanish</span><span class="lang-level" data-i18n="lang3-l">Intermediate</span></div>
+          <div class="lang-bar" role="presentation"><div class="lang-fill" style="--w: 40%"></div></div>
+        </div>
+      </div>
+    </section>
+
     <!-- ======= ABOUT ======= -->
     <section id="about">
       <h2 class="reveal"><span class="kicker" data-i18n="k-about">Who I am</span><span data-i18n="t-about">About Me</span></h2>
+
+      <div class="card viz-card reveal" id="journeyViz">
+        <p class="viz-lede" id="journeyLede"></p>
+        <div class="journey-grid">
+          <div class="globe-wrap">
+            <div id="globe" class="globe" role="img" aria-label="Globe"></div>
+            <div class="globe-controls">
+              <button type="button" class="viz-chip" id="globeReset" data-i18n="j-whole">Whole journey</button>
+              <span class="viz-hint" data-i18n="j-drag">Drag to rotate</span>
+            </div>
+          </div>
+          <div class="journey-side">
+            <div class="place-list" id="placeList" role="group"></div>
+            <div class="place-detail" id="placeDetail" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+
       <div class="card about-card reveal">
         <p data-i18n="about-p1">I'm originally from Brazil, now living in West Palm Beach, FL, and I speak Portuguese, English, and Spanish.</p>
         <p data-i18n="about-p2">I'm currently pursuing a Master of Science in Computer Science at Palm Beach Atlantic University, specializing in Artificial Intelligence, with an expected graduation in May 2027 (4.0 GPA). I also completed my Bachelor's in Computer Science with a minor in Business Administration at PBA in three years, graduating Summa Cum Laude (3.98 GPA).</p>
@@ -642,6 +706,18 @@
 
   <button type="button" id="backToTop" aria-label="Back to top"><svg aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
 
+  <div class="viz-tip" id="tip" role="tooltip" hidden></div>
+
   <script src="js/script.js" defer></script>
+  <script src="lib/d3.min.js" defer></script>
+  <script src="lib/topojson-client.min.js" defer></script>
+  <script src="data/resume.js" defer></script>
+  <script src="js/viz-i18n.js" defer></script>
+  <script src="js/viz-core.js" defer></script>
+  <script src="js/viz-career.js" defer></script>
+  <script src="js/viz-impact.js" defer></script>
+  <script src="js/viz-skills.js" defer></script>
+  <script src="js/viz-courses.js" defer></script>
+  <script src="js/viz-journey.js" defer></script>
 </body>
 </html>

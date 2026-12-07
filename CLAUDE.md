@@ -12,6 +12,11 @@ Virginia Borja's résumé as a single-page, trilingual (EN/PT/ES) website with l
 index.html                       The whole page; text is tagged with data-i18n keys
 css/styles.css                   Theming (light/dark), layout, responsive and print styles
 js/script.js                     I18N dictionaries (en, pt, es), theme, typewriter, tabs, interactions
+css/viz.css                      Styles for the graphs (uses the tokens from styles.css)
+js/viz-i18n.js                   Graph text in en, pt and es (merged into I18N at load)
+js/viz-core.js, js/viz-*.js      Graph helpers and one file per graph (career, impact, skills, courses, journey)
+data/resume.js                   Data behind the graphs; data/*.json is the globe's map data
+lib/                             D3 v7 and topojson-client (vendored)
 images/                          Photo (master + optimized sizes), og-image, favicons
 files/Virginia-Borja-Resume.pdf  Résumé PDF behind the "Download résumé (PDF)" button
 files/README.md                  How to replace the PDF
@@ -25,6 +30,7 @@ Preview locally with `python -m http.server` from the repo root.
 ### Text and translations
 - **Every visible text change needs English, Portuguese and Spanish.**
 - Translations live in the `I18N` object in `js/script.js`, which has three dictionaries: `en`, `pt` and `es`. The English text is also written in `index.html` as the default. A text change therefore touches four places: the HTML, `I18N.en`, `I18N.pt` and `I18N.es`.
+- The graphs read their facts from `data/resume.js` and their wording from `js/viz-i18n.js`. When a role, date, course, skill or award changes in `index.html`, update `data/resume.js` too; graph wording needs all three languages in `js/viz-i18n.js`.
 - New text needs a `data-i18n` key on its element and an entry with that key in all three dictionaries.
 - Official names (companies, schools, project names, awards) stay in English.
 - When an experience, project or skill changes here, check whether the same fact appears on the portfolio or landing page in `virginiaborja.github.io` and keep them consistent.
